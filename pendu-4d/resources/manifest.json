@@ -1,0 +1,12 @@
+{
+  "name": "Pendu Duel 4D",
+  "id": 15018,
+  "commands": [
+    { "theme": "Pendu Duel", "syntax": "PENDU OPEN:T" },
+    { "theme": "Pendu Duel", "syntax": "PENDU CLIENT NEXT:T", "threadSafe": true },
+    { "theme": "Pendu Duel", "syntax": "PENDU CLIENT UPDATE(&T):T", "threadSafe": true },
+    { "theme": "Pendu Duel", "syntax": "PENDU SERVER REQUEST(&T):T", "threadSafe": true },
+    { "theme": "Pendu Duel", "syntax": "PENDU CLOSE:T" },
+    { "theme": "Pendu Duel", "syntax": "PENDU CLIENT FINISH:T", "threadSafe": true }
+  ]
+}

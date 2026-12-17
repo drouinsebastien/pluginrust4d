@@ -1,0 +1,50 @@
+{
+	"Sources/Methods/Tetris_ErrorTest.4dm": {
+		"left": 772,
+		"top": 483,
+		"width": 1000,
+		"height": 488
+	},
+	"Sources/Methods/Tetris_IdentityTest.4dm": {
+		"left": 772,
+		"top": 483,
+		"width": 1000,
+		"height": 488
+	},
+	"Sources/Methods/Tetris_IdentityWorker.4dm": {
+		"left": 772,
+		"top": 483,
+		"width": 1000,
+		"height": 488
+	},
+	"Sources/Methods/Tetris_Pump.4dm": {
+		"left": 772,
+		"top": 483,
+		"width": 1000,
+		"height": 488
+	},
+	"Sources/Methods/Tetris_PumpError.4dm": {
+		"left": 772,
+		"top": 483,
+		"width": 1000,
+		"height": 488
+	},
+	"Sources/Methods/Tetris_Server.4dm": {
+		"left": 772,
+		"top": 483,
+		"width": 1000,
+		"height": 488
+	},
+	"Sources/Methods/Tetris_Smoke.4dm": {
+		"left": 772,
+		"top": 483,
+		"width": 1000,
+		"height": 488
+	},
+	"Sources/Methods/Tetris_Start.4dm": {
+		"left": 772,
+		"top": 483,
+		"width": 1000,
+		"height": 488
+	}
+}

@@ -1,0 +1,2 @@
+//%attributes = {}
+rabbitmqFeatureAction(Form; "ack")

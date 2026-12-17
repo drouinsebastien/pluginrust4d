@@ -1,0 +1,92 @@
+{
+  "windowTitle": "RabbitMQ - Consommateur natif",
+  "windowMinWidth": 760,
+  "windowMinHeight": 620,
+  "events": ["onLoad", "onTimer", "onCloseBox", "onUnload"],
+  "method": "method.4dm",
+  "pages": [
+    null,
+    {
+      "objects": {
+        "Titre": {
+          "type": "text", "text": "RabbitMQ : consommation native continue",
+          "left": 24, "top": 18, "width": 700, "height": 28,
+          "fontSize": 18, "fontWeight": "bold"
+        },
+        "Introduction": {
+          "type": "text", "text": "Serveur de test isolé • Réception avec basic.consume",
+          "left": 24, "top": 50, "width": 700, "height": 22
+        },
+        "Demarrer": {
+          "type": "button", "text": "1. Démarrer",
+          "left": 24, "top": 86, "width": 145, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Demarrer.4dm"
+        },
+        "Arreter": {
+          "type": "button", "text": "Arrêter",
+          "left": 181, "top": 86, "width": 145, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Arreter.4dm"
+        },
+        "Etat": {
+          "type": "input", "dataSource": "Form.etat", "enterable": false,
+          "left": 340, "top": 88, "width": 390, "height": 28
+        },
+        "QueueLabel": {
+          "type": "text", "text": "Queue unique pour cette fenêtre",
+          "left": 24, "top": 136, "width": 650, "height": 20
+        },
+        "Queue": {
+          "type": "input", "dataSource": "Form.queue", "enterable": false,
+          "left": 24, "top": 159, "width": 706, "height": 28
+        },
+        "MessageLabel": {
+          "type": "text", "text": "Message texte à publier",
+          "left": 24, "top": 207, "width": 600, "height": 20
+        },
+        "Message": {
+          "type": "input", "dataSource": "Form.message",
+          "left": 24, "top": 230, "width": 530, "height": 28
+        },
+        "Publier": {
+          "type": "button", "text": "2. Publier",
+          "left": 566, "top": 228, "width": 164, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Publier.4dm"
+        },
+        "NombreLabel": {
+          "type": "text", "text": "Messages reçus",
+          "left": 24, "top": 280, "width": 190, "height": 20
+        },
+        "Nombre": {
+          "type": "input", "dataSource": "Form.nombre", "enterable": false,
+          "left": 24, "top": 304, "width": 140, "height": 28
+        },
+        "InfoAck": {
+          "type": "text", "text": "La démonstration acquitte automatiquement les messages reçus.",
+          "left": 190, "top": 307, "width": 540, "height": 22
+        },
+        "RecuLabel": {
+          "type": "text", "text": "Dernier message reçu",
+          "left": 24, "top": 354, "width": 300, "height": 20
+        },
+        "Recu": {
+          "type": "input", "dataSource": "Form.recu", "enterable": false,
+          "left": 24, "top": 377, "width": 706, "height": 30
+        },
+        "ResultatLabel": {
+          "type": "text", "text": "Publication / erreur du consommateur",
+          "left": 24, "top": 426, "width": 500, "height": 20
+        },
+        "Resultat": {
+          "type": "input", "dataSource": "Form.resultat", "enterable": false,
+          "left": 24, "top": 449, "width": 706, "height": 96
+        },
+        "Fermer": {
+          "type": "button", "text": "Fermer la fenêtre",
+          "left": 560, "top": 565, "width": 170, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Fermer.4dm"
+        }
+      }
+    }
+  ],
+  "$4d": { "version": "1", "kind": "form" }
+}

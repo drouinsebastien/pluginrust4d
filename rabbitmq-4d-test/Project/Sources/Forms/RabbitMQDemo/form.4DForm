@@ -1,0 +1,101 @@
+{
+  "windowTitle": "RabbitMQ - Démonstration 4D",
+  "windowMinWidth": 760,
+  "windowMinHeight": 620,
+  "events": ["onLoad", "onUnload"],
+  "method": "method.4dm",
+  "pages": [
+    null,
+    {
+      "objects": {
+        "Titre": {
+          "type": "text", "text": "RabbitMQ : envoyer et recevoir un message",
+          "left": 24, "top": 18, "width": 700, "height": 28,
+          "fontSize": 18, "fontWeight": "bold"
+        },
+        "Introduction": {
+          "type": "text",
+          "text": "Serveur de test isolé • Configuration : config.local.json",
+          "left": 24, "top": 50, "width": 700, "height": 22
+        },
+        "Connexion": {
+          "type": "button", "text": "1. Connecter",
+          "left": 24, "top": 86, "width": 145, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Connexion.4dm"
+        },
+        "Deconnexion": {
+          "type": "button", "text": "Déconnecter",
+          "left": 181, "top": 86, "width": 145, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Deconnexion.4dm"
+        },
+        "Etat": {
+          "type": "input", "dataSource": "Form.etat", "enterable": false,
+          "left": 340, "top": 88, "width": 390, "height": 28
+        },
+        "QueueLabel": {
+          "type": "text", "text": "Queue de test créée pour cette fenêtre",
+          "left": 24, "top": 136, "width": 650, "height": 20
+        },
+        "Queue": {
+          "type": "input", "dataSource": "Form.queue", "enterable": false,
+          "left": 24, "top": 159, "width": 530, "height": 28
+        },
+        "Declarer": {
+          "type": "button", "text": "2. Déclarer la queue",
+          "left": 566, "top": 157, "width": 164, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Declarer.4dm"
+        },
+        "MessageLabel": {
+          "type": "text", "text": "Message texte à envoyer",
+          "left": 24, "top": 207, "width": 600, "height": 20
+        },
+        "Message": {
+          "type": "input", "dataSource": "Form.message",
+          "left": 24, "top": 230, "width": 530, "height": 28
+        },
+        "Publier": {
+          "type": "button", "text": "3. Publier",
+          "left": 566, "top": 228, "width": 164, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Publier.4dm"
+        },
+        "Recevoir": {
+          "type": "button", "text": "4. Lire un message",
+          "left": 24, "top": 280, "width": 165, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Recevoir.4dm"
+        },
+        "Ack": {
+          "type": "button", "text": "5. Acquitter",
+          "left": 201, "top": 280, "width": 165, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Ack.4dm"
+        },
+        "InfoAck": {
+          "type": "text",
+          "text": "Sans acquittement, le message revient dans la queue à la déconnexion.",
+          "left": 24, "top": 325, "width": 700, "height": 22
+        },
+        "RecuLabel": {
+          "type": "text", "text": "Message reçu",
+          "left": 24, "top": 359, "width": 300, "height": 20
+        },
+        "Recu": {
+          "type": "input", "dataSource": "Form.recu", "enterable": false,
+          "left": 24, "top": 382, "width": 706, "height": 30
+        },
+        "ResultatLabel": {
+          "type": "text", "text": "Dernière réponse JSON du plugin",
+          "left": 24, "top": 429, "width": 500, "height": 20
+        },
+        "Resultat": {
+          "type": "input", "dataSource": "Form.resultat", "enterable": false,
+          "left": 24, "top": 452, "width": 706, "height": 95
+        },
+        "Fermer": {
+          "type": "button", "text": "Fermer la fenêtre",
+          "left": 560, "top": 565, "width": 170, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Fermer.4dm"
+        }
+      }
+    }
+  ],
+  "$4d": { "version": "1", "kind": "form" }
+}

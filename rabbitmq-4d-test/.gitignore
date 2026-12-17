@@ -1,0 +1,9 @@
+/config.local.json
+/config.run.json
+/result*.json
+/tool4d*.log
+/Plugins/
+/Project/DerivedData/
+/Resources/
+/userPreferences.*/
+/verify-fixtures/

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="TetrisDuel" uuid="B7F330530371484D9B6E9AB1D950AD11" collation_locale="fr">
+    <schema name="DEFAULT_SCHEMA"/>
+</base>

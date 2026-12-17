@@ -1,0 +1,56 @@
+{
+	"map": [
+		{
+			"id": 2147483647,
+			"path": "Sources/Methods/Pendu_CompileCheck.4dm"
+		},
+		{
+			"id": 2147483646,
+			"path": "Sources/Methods/Pendu_Pump.4dm"
+		},
+		{
+			"id": 2147483645,
+			"path": "Sources/Methods/Pendu_PumpError.4dm"
+		},
+		{
+			"id": 2147483644,
+			"path": "Sources/Methods/Pendu_Server.4dm",
+			"parameters": [
+				{
+					"parameterName": "",
+					"parameterType": 284
+				},
+				{
+					"parameterName": "request",
+					"parameterType": 284
+				}
+			]
+		},
+		{
+			"id": 2147483643,
+			"path": "Sources/Methods/Pendu_Smoke.4dm"
+		},
+		{
+			"id": 2147483642,
+			"path": "Sources/Methods/Pendu_Start.4dm",
+			"parameters": [
+				{
+					"parameterName": "",
+					"parameterType": 0
+				},
+				{
+					"parameterName": "params",
+					"parameterType": 1216
+				}
+			]
+		},
+		{
+			"id": 2147483641,
+			"path": "Sources/DatabaseMethods/onStartup.4dm"
+		}
+	],
+	"targets": {
+		"x86_64_generic": true
+	},
+	"arch64": true
+}

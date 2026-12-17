@@ -1,0 +1,177 @@
+{
+  "windowTitle": "RabbitMQ - Publication fiable et topologie",
+  "windowMinWidth": 900,
+  "windowMinHeight": 750,
+  "events": ["onLoad", "onTimer", "onUnload"],
+  "method": "method.4dm",
+  "pages": [
+    null,
+    {
+      "objects": {
+        "Titre": {
+          "type": "text", "text": "RabbitMQ : publication fiable, topologie et reconnexion",
+          "left": 24, "top": 14, "width": 840, "height": 28,
+          "fontSize": 18, "fontWeight": "bold"
+        },
+        "Introduction": {
+          "type": "text", "text": "Serveur de test isolé • Reconnexion activée pour cette fenêtre",
+          "left": 24, "top": 46, "width": 840, "height": 20
+        },
+        "Connecter": {
+          "type": "button", "text": "1. Connecter",
+          "left": 24, "top": 74, "width": 150, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Connecter.4dm"
+        },
+        "Deconnecter": {
+          "type": "button", "text": "Déconnecter",
+          "left": 184, "top": 74, "width": 150, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Deconnecter.4dm"
+        },
+        "Etat": {
+          "type": "input", "dataSource": "Form.etat", "enterable": false,
+          "left": 344, "top": 76, "width": 520, "height": 28
+        },
+        "QueueLabel": {
+          "type": "text", "text": "Queue unique",
+          "left": 24, "top": 120, "width": 220, "height": 20
+        },
+        "QueueValeur": {
+          "type": "input", "dataSource": "Form.queue", "enterable": false,
+          "left": 24, "top": 142, "width": 655, "height": 28
+        },
+        "Queue": {
+          "type": "button", "text": "2. Déclarer queue",
+          "left": 690, "top": 140, "width": 174, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Queue.4dm"
+        },
+        "SourceLabel": {
+          "type": "text", "text": "Exchange source",
+          "left": 24, "top": 181, "width": 300, "height": 20
+        },
+        "TypeLabel": {
+          "type": "text", "text": "Type des échanges : direct, topic ou fanout",
+          "left": 330, "top": 181, "width": 290, "height": 20
+        },
+        "Type": {
+          "type": "input", "dataSource": "Form.kind",
+          "left": 625, "top": 177, "width": 125, "height": 24
+        },
+        "SourceValeur": {
+          "type": "input", "dataSource": "Form.source", "enterable": false,
+          "left": 24, "top": 203, "width": 655, "height": 28
+        },
+        "Source": {
+          "type": "button", "text": "3. Déclarer source",
+          "left": 690, "top": 201, "width": 174, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Source.4dm"
+        },
+        "DestinationLabel": {
+          "type": "text", "text": "Exchange destination",
+          "left": 24, "top": 242, "width": 350, "height": 20
+        },
+        "DestinationValeur": {
+          "type": "input", "dataSource": "Form.destination", "enterable": false,
+          "left": 24, "top": 264, "width": 655, "height": 28
+        },
+        "Destination": {
+          "type": "button", "text": "4. Déclarer destination",
+          "left": 690, "top": 262, "width": 174, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Destination.4dm"
+        },
+        "LiaisonLabel": {
+          "type": "text", "text": "Clé : demo • source → destination → queue",
+          "left": 24, "top": 308, "width": 320, "height": 22
+        },
+        "LierQueue": {
+          "type": "button", "text": "5. Lier la queue",
+          "left": 350, "top": 303, "width": 190, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/LierQueue.4dm"
+        },
+        "LierExchange": {
+          "type": "button", "text": "6. Lier les exchanges",
+          "left": 550, "top": 303, "width": 210, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/LierExchange.4dm"
+        },
+        "MessageLabel": {
+          "type": "text", "text": "Message à publier",
+          "left": 24, "top": 346, "width": 260, "height": 20
+        },
+        "Message": {
+          "type": "input", "dataSource": "Form.message",
+          "left": 24, "top": 368, "width": 440, "height": 28
+        },
+        "Publier": {
+          "type": "button", "text": "7. Publier fiable",
+          "left": 474, "top": 366, "width": 185, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Publier.4dm"
+        },
+        "NonRoute": {
+          "type": "button", "text": "Tester non-routé",
+          "left": 669, "top": 366, "width": 195, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/NonRoute.4dm"
+        },
+        "Lire": {
+          "type": "button", "text": "8. Lire",
+          "left": 24, "top": 410, "width": 140, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Lire.4dm"
+        },
+        "Acquitter": {
+          "type": "button", "text": "9. Acquitter",
+          "left": 174, "top": 410, "width": 140, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Acquitter.4dm"
+        },
+        "Recu": {
+          "type": "input", "dataSource": "Form.recu", "enterable": false,
+          "left": 324, "top": 412, "width": 540, "height": 28
+        },
+        "NettoyageLabel": {
+          "type": "text", "text": "Nettoyage : délier puis supprimer (queue vide uniquement)",
+          "left": 24, "top": 456, "width": 810, "height": 20
+        },
+        "DelierQueue": {
+          "type": "button", "text": "Délier queue",
+          "left": 24, "top": 480, "width": 160, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/DelierQueue.4dm"
+        },
+        "DelierExchange": {
+          "type": "button", "text": "Délier exchanges",
+          "left": 194, "top": 480, "width": 170, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/DelierExchange.4dm"
+        },
+        "SupprimerQueue": {
+          "type": "button", "text": "Supprimer queue",
+          "left": 374, "top": 480, "width": 150, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/SupprimerQueue.4dm"
+        },
+        "SupprimerSource": {
+          "type": "button", "text": "Supprimer source",
+          "left": 534, "top": 480, "width": 155, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/SupprimerSource.4dm"
+        },
+        "SupprimerDestination": {
+          "type": "button", "text": "Supprimer destination",
+          "left": 699, "top": 480, "width": 165, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/SupprimerDestination.4dm"
+        },
+        "Info": {
+          "type": "input", "dataSource": "Form.info", "enterable": false,
+          "left": 24, "top": 526, "width": 840, "height": 28
+        },
+        "ResultatLabel": {
+          "type": "text", "text": "Dernière réponse JSON du plugin",
+          "left": 24, "top": 566, "width": 500, "height": 20
+        },
+        "Resultat": {
+          "type": "input", "dataSource": "Form.resultat", "enterable": false,
+          "left": 24, "top": 590, "width": 840, "height": 85
+        },
+        "Fermer": {
+          "type": "button", "text": "Fermer la fenêtre",
+          "left": 694, "top": 693, "width": 170, "height": 32,
+          "events": ["onClick"], "method": "ObjectMethods/Fermer.4dm"
+        }
+      }
+    }
+  ],
+  "$4d": { "version": "1", "kind": "form" }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="rabbitmq-test" uuid="9B00D1297FEA48538C647D2E4E263CDA" collation_locale="fr">
+	<schema name="DEFAULT_SCHEMA"/>
+</base>

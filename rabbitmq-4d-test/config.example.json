@@ -1,0 +1,12 @@
+{
+  "isolated_server": false,
+  "connection": {
+    "host": "127.0.0.1",
+    "port": 5672,
+    "username": "guest",
+    "password": "guest",
+    "vhost": "/"
+  },
+  "queue_prefix": "rabbitmq4d.tool4d-test",
+  "test_login_refusal": false
+}

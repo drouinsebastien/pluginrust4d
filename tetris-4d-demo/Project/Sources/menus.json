@@ -1,0 +1,14 @@
+{
+  "bars": [
+    { "id": 1, "name": "Tetris", "items": [{ "link": 32001 }, { "link": 32002 }] }
+  ],
+  "menus": [
+    { "link": 32001, "title": "Partie", "items": [
+      { "title": "Jouer", "method": "Tetris_Start" },
+      { "title": ":xliff:CommonMenuItemQuit", "action": "quit" }
+    ] },
+    { "link": 32002, "title": ":xliff:CommonMenuMode", "items": [
+      { "title": ":xliff:CommonMenuItemDesign", "action": "design" }
+    ] }
+  ]
+}
