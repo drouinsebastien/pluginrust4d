@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="RustPluginTest" uuid="5A3E6EE082CC43E78FDB329909ADD103" collation_locale="fr">
+	<schema name="DEFAULT_SCHEMA"/>
+</base>
