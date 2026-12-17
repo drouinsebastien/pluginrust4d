@@ -1,0 +1,10 @@
+{
+  "name": "Nouveau plugin maitre Rust",
+  "id": 15001,
+  "commands": [
+    {
+      "theme": "Rust",
+      "syntax": "RUST POC:L"
+    }
+  ]
+}
