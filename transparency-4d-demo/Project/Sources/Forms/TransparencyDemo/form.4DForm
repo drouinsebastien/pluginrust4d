@@ -1,0 +1,66 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "variable",
+	"windowSizingY": "variable",
+	"windowMinWidth": 512,
+	"windowMinHeight": 160,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 24,
+	"bottomMargin": 24,
+	"events": [
+		"onClick",
+		"onUnload"
+	],
+	"windowTitle": "transparency-4d — Démonstration",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"opacity90": {
+					"type": "button",
+					"left": 24,
+					"top": 24,
+					"width": 220,
+					"height": 44,
+					"text": "Opacité 90 %",
+					"events": ["onClick"]
+				},
+				"opacity70": {
+					"type": "button",
+					"left": 268,
+					"top": 24,
+					"width": 220,
+					"height": 44,
+					"text": "Opacité 70 %",
+					"events": ["onClick"]
+				},
+				"opacity50": {
+					"type": "button",
+					"left": 24,
+					"top": 92,
+					"width": 220,
+					"height": 44,
+					"text": "Opacité 50 %",
+					"events": ["onClick"]
+				},
+				"restoreOpacity": {
+					"type": "button",
+					"left": 268,
+					"top": 92,
+					"width": 220,
+					"height": 44,
+					"text": "Restaurer l'opacité",
+					"events": ["onClick"]
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,14 @@
+# 4D data, logs and derived files
+[dD][aA][tT][aA]/
+Logs/
+DerivedData/
+Libraries/
+userPreferences.*/
+
+# System files
+.DS_Store
+ehthumbs.db
+Thumbs.db
+
+# Machine-specific 4D settings
+Settings/
