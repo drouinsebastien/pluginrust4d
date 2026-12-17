@@ -1,0 +1,26 @@
+{
+  "name": "RabbitMQ 4D",
+  "id": 15014,
+  "commands": [
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ CONNECT(&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ PUBLISH(&T;&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ DECLARE QUEUE(&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ GET(&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ ACK(&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ CLOSE(&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ CONSUME(&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ NEXT(&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ CONSUMER ACK(&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ CONSUMER NACK(&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ CANCEL(&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ PUBLISH RELIABLE(&T;&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ DELETE QUEUE(&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ DECLARE EXCHANGE(&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ DELETE EXCHANGE(&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ BIND QUEUE(&T;&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ UNBIND QUEUE(&T;&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ BIND EXCHANGE(&T;&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ UNBIND EXCHANGE(&T;&T;&T;&T):T", "threadSafe": true },
+    { "theme": "RabbitMQ", "syntax": "RABBITMQ STATUS(&T):T", "threadSafe": true }
+  ]
+}
