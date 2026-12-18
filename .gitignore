@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Rust
+target/
+
+# 4D build outputs
+*.bundle/
+
+# 4D derived / machine-specific files
+Data/
+DerivedData/
+userPreferences.*/
+Logs/
+Settings/
