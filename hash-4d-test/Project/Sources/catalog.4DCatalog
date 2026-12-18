@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="PenduDuel" uuid="7B7B7E40A3F84287B5EC159B274C9F13" collation_locale="fr">
+    <schema name="DEFAULT_SCHEMA"/>
+</base>

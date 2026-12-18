@@ -1,0 +1,8 @@
+{
+  "name": "Hash 4D",
+  "id": 15031,
+  "commands": [
+    { "theme": "Hash 4D", "syntax": "HASH COMPUTE(&T):T", "threadSafe": true },
+    { "theme": "Hash 4D", "syntax": "HASH ALGORITHMS:T", "threadSafe": true }
+  ]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><preferences stamp="5">
+	<com.4d>
+		<general last_opening_mode="0"/>
+		<database>
+			<data_storage data_path="Project/Data/Hash4DTest.4DD"/>
+		</database>
+	</com.4d>
+</preferences>

@@ -1,0 +1,15 @@
+{
+  "bars": [
+    { "id": 1, "name": "Hash", "items": [{ "link": 32001 }, { "link": 32002 }] }
+  ],
+  "menus": [
+    { "link": 32001, "title": "Hash", "items": [
+      { "title": "Demo", "method": "Hash_Demo" },
+      { "title": "Auto-test", "method": "Hash_Smoke" },
+      { "title": ":xliff:CommonMenuItemQuit", "action": "quit" }
+    ] },
+    { "link": 32002, "title": ":xliff:CommonMenuMode", "items": [
+      { "title": ":xliff:CommonMenuItemDesign", "action": "design" }
+    ] }
+  ]
+}
