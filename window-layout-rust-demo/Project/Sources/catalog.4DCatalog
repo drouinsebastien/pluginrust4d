@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="WindowLayoutDemo" uuid="B2453091D3FA4C8AB07957B4F1D806F7" collation_locale="en">
+  <schema name="DEFAULT_SCHEMA"/>
+  <base_extra>
+    <journal_file journal_file_enabled="false"/>
+  </base_extra>
+</base>

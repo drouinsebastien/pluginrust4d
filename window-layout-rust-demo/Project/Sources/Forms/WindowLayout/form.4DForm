@@ -1,0 +1,56 @@
+{
+  "$4d": { "version": "1", "kind": "form" },
+  "windowSizingX": "variable",
+  "windowSizingY": "variable",
+  "windowMinWidth": 480,
+  "windowMinHeight": 250,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "windowTitle": "Window Layout Rust",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "events": ["onLoad", "onUnload"],
+  "pages": [
+    { "objects": {} },
+    { "objects": {
+      "Title": {
+        "type": "text", "left": 20, "top": 20, "width": 440, "height": 28,
+        "text": "Placement des fenêtres en Rust", "fontWeight": "bold"
+      },
+      "Instructions": {
+        "type": "text", "left": 20, "top": 58, "width": 440, "height": 48,
+        "text": "Utilisez les boutons ou déplacez cette fenêtre vers un bord."
+      },
+      "Left": {
+        "type": "button", "left": 20, "top": 120, "width": 100, "height": 27,
+        "text": "Gauche", "shortcutKey": "[left arrow]", "shortcutAccel": true,
+        "shortcutAlt": true, "method": "ObjectMethods/Left.4dm", "events": ["onClick"]
+      },
+      "Right": {
+        "type": "button", "left": 130, "top": 120, "width": 100, "height": 27,
+        "text": "Droite", "shortcutKey": "[right arrow]", "shortcutAccel": true,
+        "shortcutAlt": true, "method": "ObjectMethods/Right.4dm", "events": ["onClick"]
+      },
+      "Top": {
+        "type": "button", "left": 240, "top": 120, "width": 100, "height": 27,
+        "text": "Haut", "shortcutKey": "[up arrow]", "shortcutAccel": true,
+        "shortcutAlt": true, "method": "ObjectMethods/Top.4dm", "events": ["onClick"]
+      },
+      "Bottom": {
+        "type": "button", "left": 350, "top": 120, "width": 100, "height": 27,
+        "text": "Bas", "shortcutKey": "[down arrow]", "shortcutAccel": true,
+        "shortcutAlt": true, "method": "ObjectMethods/Bottom.4dm", "events": ["onClick"]
+      },
+      "Keys": {
+        "type": "text", "left": 20, "top": 158, "width": 440, "height": 22,
+        "text": "Raccourcis : Ctrl + Alt + flèche"
+      },
+      "Status": {
+        "type": "button", "left": 20, "top": 191, "width": 180, "height": 27,
+        "text": "État automatique", "method": "ObjectMethods/Status.4dm", "events": ["onClick"]
+      }
+    } }
+  ]
+}

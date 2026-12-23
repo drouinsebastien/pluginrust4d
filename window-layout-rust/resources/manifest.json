@@ -1,0 +1,13 @@
+{
+  "name": "WindowLayoutRust",
+  "id": 15032,
+  "commands": [
+    { "theme": "Window Layout", "syntax": "WL SNAP(&L):L" },
+    { "theme": "Window Layout", "syntax": "WL ENABLE:L" },
+    { "theme": "Window Layout", "syntax": "WL DISABLE:L" },
+    { "theme": "Window Layout", "syntax": "WL AUTO STATUS:L" },
+    { "theme": "Window Layout", "syntax": "WL SNAP WINDOW(&L;&L):L" },
+    { "theme": "Window Layout", "syntax": "WL ENABLE WINDOW(&L):L" },
+    { "theme": "Window Layout", "syntax": "WL DISABLE WINDOW(&L):L" }
+  ]
+}
